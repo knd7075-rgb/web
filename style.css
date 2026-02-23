@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* Header - Banner */
+.header {
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Slogan */
+.slogan {
+    background-color: #D3D3D3;
+    text-align: center;
+    width: 100%;
+    font-size: 150%;
+    padding: 15px 10px;
+    color: #333;
+}
+
+/* Content */
+.content {
+    text-align: center;
+    padding: 15px;
+    font-size: 200%;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Container cho content */
+.content-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+/* Ô chứa văn bản */
+.text-box {
+    width: 70%;
+    color: Navy;
+    font-size: 16px;
+    text-align: left;
+    padding: 15px;
+}
+
+/* Ô chứa hình ảnh */
+.image-box {
+    width: 30%;
+}
+
+.image-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+    background-color: #F5F5F5;
+    font-size: 200%;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 30px;
+    border-top: 1px solid #ccc;
+    color: #333;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.footer a {
+    color: Navy;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Link styling */
+a {
+    color: Navy;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive - Tablet (768px and below) */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 24px;
+    }
+    
+    .slogan {
+        font-size: 120%;
+        padding: 12px 10px;
+    }
+    
+    .content {
+        font-size: 150%;
+        padding: 12px;
+    }
+    
+    .content-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .text-box, .image-box {
+        width: 100%;
+    }
+    
+    .footer {
+        font-size: 150%;
+        padding: 15px 10px;
+    }
+    
+    .footer a {
+        margin: 0 5px;
+        display: inline-block;
+    }
+}
+
+/* Responsive - Mobile (480px and below) */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .header {
+        padding: 15px 10px;
+    }
+    
+    .header h1 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+    
+    .slogan {
+        font-size: 100%;
+        padding: 10px 10px;
+        line-height: 1.4;
+    }
+    
+    .content {
+        font-size: 110%;
+        padding: 10px;
+    }
+    
+    .content h2 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+    
+    .text-box {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+        text-align: justify;
+    }
+    
+    .image-box {
+        width: 100%;
+    }
+    
+    .content-container {
+        gap: 10px;
+        margin: 15px 0;
+    }
+    
+    .footer {
+        font-size: 110%;
+        padding: 12px 10px;
+    }
+    
+    .footer p {
+        font-size: 12px;
+        margin: 8px 0;
+    }
+    
+    .footer a {
+        margin: 0 3px;
+        display: inline-block;
+        font-size: 12px;
+    }
+}
+
